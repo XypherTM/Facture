@@ -1,0 +1,15 @@
+com\facture\fact\product\ProductRepository.class
+com\facture\fact\product\ProductController.class
+com\facture\fact\FactApplication.class
+com\facture\fact\invoice\InvoiceController.class
+com\facture\fact\invoice\InvoiceRepository.class
+com\facture\fact\invoice\InvoiceLineRepository.class
+com\facture\fact\client\ClientService.class
+com\facture\fact\invoice\InvoiceService.class
+com\facture\fact\product\Product.class
+com\facture\fact\client\ClientRepository.class
+com\facture\fact\invoice\Invoice.class
+com\facture\fact\invoice\InvoiceLine.class
+com\facture\fact\client\ClientController.class
+com\facture\fact\product\ProductService.class
+com\facture\fact\client\Client.class
